@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Corte &amp; Cor — corte, barba e cor em Brasília (demo)</title>
+<meta name="description" content="Demo fictício de salão e barbearia em Brasília: cortes, barba e coloração com agendamento em 3 toques pelo WhatsApp.">
+<meta name="theme-color" content="#0D0C0B">
+<script>
+  /* só anima se o usuário NÃO pedir movimento reduzido */
+  (function () {
+    try {
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('anim');
+      }
+    } catch (e) {}
+  })();
+</script>
+<link rel="preload" href="fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FF4D1C'/%3E%3Ctext x='32' y='43' font-family='Arial Black,Arial' font-size='26' font-weight='900' text-anchor='middle' fill='%230D0C0B'%3EC%26C%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- cursor custom (só desktop) -->
+<div class="cursor" aria-hidden="true">
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+</div>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="Studio Corte e Cor — início">
+    <span class="brand-mark">C&amp;C</span>
+    <span class="brand-name">STUDIO<br>CORTE &amp; COR</span>
+  </a>
+  <span class="top-loc">BRASÍLIA — DF</span>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <figure class="hero-media" data-parallax>
+      <img src="img/hero-800.webp"
+           srcset="img/hero-800.webp 800w, img/hero-1600.webp 1600w"
+           sizes="100vw" width="1600" height="1527" fetchpriority="high" decoding="async"
+           alt="Interior do Studio Corte e Cor: parede de tijolos, espelhos dourados e cadeiras de barbeiro">
+    </figure>
+    <div class="hero-copy">
+      <p class="eyebrow" data-reveal>ASA SUL · BRASÍLIA</p>
+      <h1 class="display" data-split>SEU NOVO CORTE COMEÇA AQUI.</h1>
+      <p class="lede" data-reveal>Corte, barba e cor com agendamento em 3 toques.</p>
+      <a class="btn btn-flame magnetic" data-reveal
+         href="https://wa.me/5561999999999?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Corte%20%26%20Cor."
+         target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        AGENDAR NO WHATSAPP
+      </a>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>CORTE</span><i>•</i><span>BARBA</span><i>•</i><span>COLORAÇÃO</span><i>•</i><span>ESCOVA</span><i>•</i><span>TRATAMENTO</span><i>•</i>
+      </div>
+      <div class="marquee-group">
+        <span>CORTE</span><i>•</i><span>BARBA</span><i>•</i><span>COLORAÇÃO</span><i>•</i><span>ESCOVA</span><i>•</i><span>TRATAMENTO</span><i>•</i>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVIÇOS -->
+  <section class="services" id="servicos">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal>SERVIÇOS</p>
+      <h2 class="display" data-split>PREÇO FECHADO, SEM SURPRESA.</h2>
+
+      <div class="svc-photos">
+        <figure data-reveal>
+          <img src="img/svc-barba.webp" width="900" height="600" loading="lazy" decoding="async"
+               alt="Barbeiro aparando a barba de um cliente com tesoura">
+        </figure>
+        <figure data-reveal>
+          <img src="img/svc-cor.webp" width="900" height="600" loading="lazy" decoding="async"
+               alt="Coloração com mechas sendo aplicada no salão">
+        </figure>
+      </div>
+
+      <ul class="price-list">
+        <li data-reveal>
+          <div><h3>CORTE MASCULINO</h3><p>Lavagem + acabamento</p></div>
+          <span class="price">R$&nbsp;<b data-count="45">45</b></span>
+        </li>
+        <li data-reveal>
+          <div><h3>CORTE + BARBA</h3><p>Combo completo</p></div>
+          <span class="price">R$&nbsp;<b data-count="70">70</b></span>
+        </li>
+        <li data-reveal>
+          <div><h3>BARBA</h3><p>Toalha quente + navalha</p></div>
+          <span class="price">R$&nbsp;<b data-count="35">35</b></span>
+        </li>
+        <li data-reveal>
+          <div><h3>CORTE FEMININO</h3><p>Consultoria + tesoura</p></div>
+          <span class="price">R$&nbsp;<b data-count="80">80</b></span>
+        </li>
+        <li data-reveal>
+          <div><h3>ESCOVA</h3><p>Secagem modelada</p></div>
+          <span class="price">R$&nbsp;<b data-count="60">60</b></span>
+        </li>
+      </ul>
+
+      <a class="btn btn-ink magnetic desktop-cta" data-reveal
+         href="https://wa.me/5561999999999?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Corte%20%26%20Cor."
+         target="_blank" rel="noopener">RESERVAR HORÁRIO</a>
+    </div>
+  </section>
+
+  <!-- AGENDAMENTO -->
+  <section class="steps" id="agendamento">
+    <figure class="steps-media" data-parallax>
+      <img src="img/passos.webp" width="1200" height="822" loading="lazy" decoding="async"
+           alt="Cadeiras clássicas de barbeiro prontas para o atendimento">
+    </figure>
+    <div class="wrap">
+      <p class="eyebrow" data-reveal>AGENDAMENTO</p>
+      <h2 class="display" data-split>3 PASSOS E ESTÁ MARCADO.</h2>
+      <ol class="steps-list">
+        <li data-reveal>
+          <span class="num" aria-hidden="true">01</span>
+          <div><h3>ESCOLHA O SERVIÇO</h3><p>Dê uma olhada nos preços acima.</p></div>
+        </li>
+        <li data-reveal>
+          <span class="num" aria-hidden="true">02</span>
+          <div><h3>CHAME NO WHATSAPP</h3><p>É um toque, sem formulário.</p></div>
+        </li>
+        <li data-reveal>
+          <span class="num" aria-hidden="true">03</span>
+          <div><h3>CONFIRME O HORÁRIO</h3><p>Pronto — a cadeira é sua.</p></div>
+        </li>
+      </ol>
+      <a class="btn btn-flame magnetic desktop-cta" data-reveal
+         href="https://wa.me/5561999999999?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Corte%20%26%20Cor."
+         target="_blank" rel="noopener">COMEÇAR AGORA</a>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTO -->
+  <section class="quote">
+    <blockquote data-split>“SAÍ DO SALÃO OUTRA PESSOA. ATENDIMENTO IMPECÁVEL DO INÍCIO AO FIM.”</blockquote>
+    <figcaption class="who" data-reveal>
+      <img src="img/avatar.webp" width="320" height="320" loading="lazy" decoding="async"
+           alt="Foto de Marina, cliente do estúdio">
+      <span><b>MARINA S.</b><br>cliente desde 2023</span>
+    </figcaption>
+  </section>
+
+  <!-- ENDEREÇO E HORÁRIO -->
+  <section class="visit" id="onde">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal>ONDE ESTAMOS</p>
+      <h2 class="display" data-split>PARA CHEGAR É PERTO.</h2>
+
+      <figure class="visit-media" data-reveal>
+        <img src="img/local.webp" width="1200" height="901" loading="lazy" decoding="async"
+             alt="Fachada do estúdio com letreiro e poste de barbeiro">
+      </figure>
+
+      <div class="visit-grid">
+        <address data-reveal>
+          SQS 108, Bloco C — Loja 4<br>
+          Asa Sul, Brasília — DF<br>
+          <a class="text-link" href="https://maps.google.com/?q=SQS+108+Bloco+C+Asa+Sul+Bras%C3%ADlia+DF"
+             target="_blank" rel="noopener">abrir no mapa ↗</a>
+        </address>
+        <dl class="hours" data-reveal>
+          <div class="hrow"><dt>Ter — Sex</dt><dd>09h — 19h</dd></div>
+          <div class="hrow"><dt>Sábado</dt><dd>08h — 18h</dd></div>
+          <div class="hrow"><dt>Dom e Seg</dt><dd class="closed">fechado</dd></div>
+        </dl>
+      </div>
+
+      <a class="btn btn-flame magnetic desktop-cta" data-reveal
+         href="https://wa.me/5561999999999?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Corte%20%26%20Cor."
+         target="_blank" rel="noopener">FALAR COM O ESTÚDIO</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span class="foot-brand">STUDIO CORTE &amp; COR</span>
+  <small>Demo fictício · WhatsApp e endereço ilustrativos · Fotos: Unsplash</small>
+</footer>
+
+<!-- botão fixo WhatsApp (só no celular) -->
+<a class="wa-bar" href="https://wa.me/5561999999999?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Corte%20%26%20Cor."
+   target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+  AGENDAR NO WHATSAPP
+</a>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
